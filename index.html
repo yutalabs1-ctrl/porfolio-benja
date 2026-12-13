@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@benja.ccreative — Dirección de Arte & Identidad Visual</title>
+  <meta name="description" content="Dirección de arte, identidad visual y diseño para música y cultura." />
+
+  <!-- Tipografías locales cargadas desde /fonts en styles.css -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Textura sutil de grano analógico (3.5% opacidad) -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Glow ambiental global que reacciona al proyecto activo -->
+  <div class="ambient-backdrop" id="ambientBackdrop" aria-hidden="true"></div>
+
+  <!-- Navegación minimalista -->
+  <header class="site-header">
+    <a href="#" class="brand-mark">
+      <span class="brand-name">@benja.ccreative</span>
+      <span class="brand-tag">ESTUDIO / ARTE</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#obras">Obras</a>
+      <a href="#retratos">Retratos</a>
+      <a href="#enfoque">Enfoque</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="availability">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Disponible 2027</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero tipográfico + pieza destacada -->
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Dirección de Arte &amp; Identidad Visual — Música &amp; Cultura</p>
+        <h1 class="hero-title">
+          Estética táctil,<br />
+          <em>atmósfera</em> y carácter.
+        </h1>
+        <p class="hero-sub">
+          Diseño sistemas visuales, portadas y universos gráficos para artistas,
+          sellos discográficos y proyectos culturales.
+        </p>
+      </div>
+
+      <!-- Pieza protagonista: TAIKI REGALO.png -->
+      <article
+        class="featured-piece project-trigger"
+        data-id="taiki"
+        data-glow="#1A6BFF"
+        tabindex="0"
+        role="button"
+        aria-label="Abrir caso de estudio: TAIKI — New Disco / Desenlace Mariposa"
+      >
+        <div class="featured-frame">
+          <img
+            src="TAIKI%20REGALO.png"
+            alt="TAIKI — New Disco / Desenlace Mariposa. Diseño tipográfico con halo azul eléctrico sobre fondo oscuro granulado."
+            loading="eager"
+          />
+          <div class="featured-vignette" aria-hidden="true"></div>
+        </div>
+
+        <div class="featured-meta">
+          <div class="meta-left">
+            <span class="meta-label">Obra Destacada</span>
+            <h2 class="meta-title">TAIKI — New Disco</h2>
+          </div>
+          <div class="meta-right">
+            <span class="meta-tag">Desenlace Mariposa</span>
+            <span class="meta-year">Identidad / Visual Key Art</span>
+            <a
+              href="https://open.spotify.com/intl-es/album/0uay3oyUK7mbdyJ4kLCZAy?si=bw0Vg5XHS2S6DSH1VLK-uw"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="spotify-pill"
+              onclick="event.stopPropagation()"
+              aria-label="Escuchar Desenlace Mariposa de Taiki en Spotify"
+            >
+              <img src="logos/spotify.png" alt="Spotify" />
+              <span>Álbum en Spotify</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Grilla editorial asimétrica -->
+    <section class="works-section" id="obras">
+      <div class="section-header">
+        <span class="section-index">01 / ARCHIVO</span>
+        <h2 class="section-title">Obras Seleccionadas</h2>
+        <p class="section-note">Pasá el cursor para activar la atmósfera de cada proyecto.</p>
+      </div>
+
+      <div class="editorial-grid">
+        <!-- Proyecto 1 (16:9 ancho completo / destacado) -->
+        <article
+          class="work-card span-wide ratio-16-9 project-trigger"
+          data-id="taiki"
+          data-glow="#1A6BFF"
+          tabindex="0"
+          role="button"
+        >
+          <div class="card-media">
+            <img src="TAIKI%20REGALO.png" alt="TAIKI — New Disco" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <div>
+              <h3>TAIKI — New Disco</h3>
+              <p>Dirección de Arte · Tipografía Experimental · Desenlace Mariposa</p>
+            </div>
+            <div class="card-meta-right">
+              <span class="card-format">16:9 / Key Art</span>
+              <a
+                href="https://open.spotify.com/intl-es/album/0uay3oyUK7mbdyJ4kLCZAy?si=bw0Vg5XHS2S6DSH1VLK-uw"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="spotify-pill"
+                onclick="event.stopPropagation()"
+                aria-label="Escuchar Desenlace Mariposa de Taiki en Spotify"
+              >
+                <img src="logos/spotify.png" alt="Spotify" />
+                <span>Álbum</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 (16:9 Feid) -->
+        <article
+          class="work-card span-wide ratio-16-9 project-trigger"
+          data-id="feid"
+          data-glow="#D8E2EC"
+          tabindex="0"
+          role="button"
+        >
+          <div class="card-media">
+            <img src="feid.png" alt="Feid — Lettering Chrome 3D y Dossier Editorial" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <div>
+              <h3>Feid — Perfil &amp; Lettering 3D</h3>
+              <p>Dirección de Arte · Lettering Cromado · Ficha Editorial</p>
+            </div>
+            <div class="card-meta-right">
+              <span class="card-format">16:9 / Visual &amp; Bio</span>
+              <a
+                href="https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="spotify-pill"
+                onclick="event.stopPropagation()"
+                aria-label="Ver perfil de Feid en Spotify"
+              >
+                <img src="logos/spotify.png" alt="Spotify" />
+                <span>Perfil</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 (16:9 + de la Cuenta — TAIKI & Colabs) -->
+        <article
+          class="work-card span-wide ratio-16-9 project-trigger"
+          data-id="mas-de-la-cuenta"
+          data-glow="#FF1E1E"
+          tabindex="0"
+          role="button"
+        >
+          <div class="card-media">
+            <img
+              src="%2B%20de%20la%20cuenta.png"
+              alt="+ de la Cuenta — TAIKI & Colaboradores. Composición tipográfica roja con desenfoque de movimiento y grano oscuro."
+              loading="lazy"
+            />
+          </div>
+          <div class="card-info">
+            <div>
+              <h3>+ de la Cuenta — TAIKI, SofTy &amp; Bati.</h3>
+              <p>Cover Art · Colaboración · Tipografía &amp; Motion Blur Carmesí</p>
+            </div>
+            <div class="card-meta-right">
+              <span class="card-format">16:9 / Single Cover</span>
+              <a
+                href="https://open.spotify.com/intl-es/album/0PDm0kBvRTK6J4TlWQaSoA?si=oRKViR5_ThaT2IH2JUsqzA"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="spotify-pill"
+                onclick="event.stopPropagation()"
+                aria-label="Escuchar + de la Cuenta de TAIKI en Spotify"
+              >
+                <img src="logos/spotify.png" alt="Spotify" />
+                <span>Canción</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Retratos de Cantantes / Poster Design -->
+    <section class="works-section portraits-section" id="retratos">
+      <div class="section-header">
+        <span class="section-index">02 / RETRATOS</span>
+        <h2 class="section-title">Retratos &amp; Poster Design</h2>
+        <p class="section-note">Tipografía de alto impacto y composición editorial centrada en artistas.</p>
+      </div>
+
+      <div class="editorial-grid">
+        <article
+          class="work-card span-wide ratio-16-9 project-trigger"
+          data-id="hades66"
+          data-glow="#E5A93C"
+          tabindex="0"
+          role="button"
+        >
+          <div class="card-media">
+            <img
+              src="HADES66-POSTER.png"
+              alt="HADES66 — Poster Design. Retrato tipográfico con máscara en letras condensadas HADES sobre fondo oscuro."
+              loading="lazy"
+            />
+          </div>
+          <div class="card-info">
+            <div>
+              <h3>HADES66 — Hades El Goat</h3>
+              <p>Poster Design · Retrato &amp; Masking Tipográfico</p>
+            </div>
+            <div class="card-meta-right">
+              <span class="card-format">16:9 / Poster Design</span>
+              <a
+                href="https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="spotify-pill"
+                onclick="event.stopPropagation()"
+                aria-label="Ver perfil de Hades66 en Spotify"
+              >
+                <img src="logos/spotify.png" alt="Spotify" />
+                <span>Perfil</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Enfoque / Sobre mí -->
+    <section class="about-section" id="enfoque">
+      <div class="about-grid">
+        <div class="about-label">
+          <span class="section-index">03 / ENFOQUE</span>
+          <h2>Diseño que se siente antes de leerse.</h2>
+        </div>
+
+        <div class="about-body">
+          <p>
+            Trabajo en la intersección entre la música independiente, la cultura visual y el
+            diseño gráfico editorial. Mi proceso combina tipografía de alto contraste,
+            texturas analógicas, grano fílmico y atmósferas lumínicas para construir piezas
+            con identidad propia.
+          </p>
+          <div class="services-list">
+            <div class="service-item">
+              <h4>Dirección de Arte</h4>
+              <p>Concepto visual para lanzamientos musicales, eras artísticas y campañas.</p>
+            </div>
+            <div class="service-item">
+              <h4>Portadas &amp; Packaging</h4>
+              <p>Artwork para álbumes, singles, vinilos, cassettes y merchandising.</p>
+            </div>
+            <div class="service-item">
+              <h4>Identidad Visual</h4>
+              <p>Sistemas gráficos para sellos, festivales, ciclos y proyectos culturales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact-section" id="contacto">
+      <span class="section-index">04 / CONTACTO</span>
+      <h2 class="contact-title">¿Tenés un lanzamiento o proyecto en mente?</h2>
+      <div class="contact-actions">
+        <button type="button" class="btn-primary" id="copyEmailBtn" data-email="benjaaguirrebiondo18@gmail.com">
+          <span id="copyEmailText">benjaaguirrebiondo18@gmail.com</span>
+          <span class="btn-hint">Copiar</span>
+        </button>
+        <div class="social-links">
+          <a href="https://instagram.com/benja.ccreative" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Behance</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Are.na</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 @benja.ccreative — Todos los derechos reservados.</span>
+    <span>Dirección de Arte · Música &amp; Cultura</span>
+  </footer>
+
+  <!-- Modal de Caso de Estudio -->
+  <div class="project-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar proyecto">
+        Cerrar [ESC]
+      </button>
+      <div class="modal-content" id="modalContent">
+        <!-- Se rellena dinámicamente desde script.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
