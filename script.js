@@ -63,6 +63,18 @@ const PROJECTS = {
     spotifyUrl: "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE",
     spotifyLabel: "Ver perfil de Hades66 en Spotify",
     spotifyEmbed: "https://open.spotify.com/embed/artist/4CQdcx66F116k2db2Y0rjE?utm_source=generator&theme=0"
+  },
+  focused: {
+    title: "FOCUSED — Tu Puedes",
+    subtitle: "Poster Design · Composición Editorial & Grano",
+    glow: "#E62229",
+    image: "FOCUSED.png",
+    description:
+      "Póster motivacional de estética brutalista-editorial. Combina una fotografía en blanco y negro con distorsión espiral y desenfoque horizontal, cortada por una diagonal roja intensa bajo la tipografía condensada 'FOCUSED — TU PUEDES'.",
+    client: "Obra Personal (@benja.ccreative)",
+    role: "Dirección de Arte, Poster Design, Manipulación",
+    format: "4:5 / Poster Print",
+    year: "2026"
   }
 };
 
